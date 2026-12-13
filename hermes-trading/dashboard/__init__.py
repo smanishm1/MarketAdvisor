@@ -1,1 +1,0 @@
-"""Local tracking dashboard (FastAPI)."""

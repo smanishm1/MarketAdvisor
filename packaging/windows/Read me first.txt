@@ -1,0 +1,28 @@
+Ledgerline for Windows
+
+Getting started
+
+1. Save the ZIP on your PC. In File Explorer, right-click it and choose
+   Extract All.
+2. Open the extracted folder and double-click Start Ledgerline.cmd.
+   Windows may display its name as Start Ledgerline.
+3. Your browser opens to your own $1,000 paper account. If you closed
+   the tab, reopen the web address shown in the Ledgerline window.
+
+Using the trader
+
+All trades use simulated dollars and public market prices. The account
+starts in cash. The trader queues its first purchases for an eligible
+U.S. market open once it has current prices.
+
+Overview shows your balance and performance against the S&P 500, tracked
+through SPY. Holdings shows what you own. Trade activity lists each
+simulated purchase and sale.
+
+Leave the Ledgerline window open and your PC awake and online for
+automatic price checks and trades. You can close the browser tab.
+To stop, close the Ledgerline window. After restarting your PC, open
+Start Ledgerline again to resume the same account.
+
+Your history is stored under your Windows account. You can find it by
+pasting %LOCALAPPDATA%\Ledgerline into the File Explorer address bar.

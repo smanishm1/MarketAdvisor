@@ -1,2 +1,0 @@
-# Windows batch files must keep CRLF line endings on every checkout
-*.bat text eol=crlf
