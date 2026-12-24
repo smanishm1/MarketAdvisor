@@ -1,0 +1,6 @@
+app/runtime/node.exe
+*.sqlite*
+*.dat
+*.log
+.env*
+.paper/
